@@ -1,5 +1,3 @@
-# Users
-
 #### *Create a new user
 ```javascript
 POST /users

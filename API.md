@@ -1,12 +1,11 @@
-# API Overview
-
 ## Table of Contents
 - [Setup](Setup)
 - [Overview](Overview)
-- [API](#api)
-  + [Users](#users)
-  + [Application](#application)
-  + [URL Shortener](#url-shortener)
-  + [Emails](#emails)
-  + [Live Feed](#live-feed)
-  + [Tickets](#tickets)
+- [API](API)
+  + [Users](Users)
+  + [Application](Application)
+  + [URL Shortener](URL-Shortener)
+  + [Emails](Emails)
+  + [Live Feed](Live-Feed)
+  + [Tickets](Tickets)
+- [Contributing](Contributing)
