@@ -1,12 +1,10 @@
-# API
-[Users](Users)
-
-[Application](Application)
-
-[URL Shortener](URL-Shortener)
-
-[Emails](Emails)
-
-[Live Feed](Live-Feed)
-
-[Tickets](Tickets)
+- [Home](Home)
+- [Setup](Setup)
+- [API](API)
+    + [Users](Users)
+    + [Application](Application)
+    + [URL Shortener](URL-Shortener)
+    + [Emails](Emails)
+    + [Live Feed](Live-Feed)
+    + [Tickets](Tickets)
+- [Contributing](Contributing)
