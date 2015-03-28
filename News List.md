@@ -8,7 +8,8 @@ POST /news
 HTTP/1.1 200 OK
 {
   "_id": String,
-  "email": String
+  "email": String,
+  "created": String
 }
 ```
 
@@ -20,7 +21,8 @@ Auth -> admin, staff
 HTTP/1.1 200 OK
 {
   "_id": String,
-  "email": String
+  "email": String,
+  "created": String
 }
 ```
 
@@ -33,7 +35,8 @@ HTTP/1.1 200 OK
 {
   "news": [{
     "_id": String,
-    "email": String
+    "email": String,
+    "created": String
   }]
 }
 ```
