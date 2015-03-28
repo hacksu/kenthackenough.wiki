@@ -1,1 +1,1 @@
-(C) 2015, HacKSU
+&copy; 2015, HacKSU
