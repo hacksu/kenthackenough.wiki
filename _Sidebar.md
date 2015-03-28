@@ -7,4 +7,5 @@
     + [Emails](Emails)
     + [Live Feed](Live-Feed)
     + [Tickets](Tickets)
+    + [News List](News-List)
 - [Contributing](Contributing)
