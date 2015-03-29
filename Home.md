@@ -1,4 +1,5 @@
 ![Kent Hack Enough](http://khe.io/img/logo.png "Kent Hack Enough")
+---
 The world's best hackathon website.
 
 ## About
