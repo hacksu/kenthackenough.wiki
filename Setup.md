@@ -1,4 +1,4 @@
-### Development
+## Development
 1. Install [Vagrant](https://www.vagrantup.com/downloads.html)
 2. Install [VirtualBox](https://www.virtualbox.org)
 3. Clone this repository
@@ -18,7 +18,7 @@ To actually start/restart the dev server, just run `npm start`.
 
 This is an alias for: `vagrant ssh -c 'cd /vagrant && pm2 startOrRestart processes.json'`
 
-### Production
+## Production
 We're running Ubuntu 14.04LTS in production. The `provision.sh` script should install and setup everything you need to run the app, as long as you put the repository in `/var/www/kenthackenough`.
 
 1. Clone this repository
