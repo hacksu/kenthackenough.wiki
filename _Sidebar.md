@@ -8,4 +8,5 @@
     + [Live Feed](Live-Feed)
     + [Tickets](Tickets)
     + [News List](News-List)
+    + [Events](Events)
 - [Contributing](Contributing)
