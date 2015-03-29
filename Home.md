@@ -6,4 +6,4 @@ This API was made in an effort to ease the organization of Kent Hack Enough as w
 
 To get familiar with this repository, please check out the documentation in the sidebar on the right. If you're interested in contributing, check out the [Contributing](Contributing) guide. If you're building a client for the API, you can get started by checking out the [API](API) guides.
 
-![Kent Hack Enough](logo.png "Kent Hack Enough")
+![Kent Hack Enough](http://khe.io/img/logo.png "Kent Hack Enough")
