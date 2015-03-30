@@ -1,7 +1,7 @@
 #### *Add a new event
 ```javascript
 POST /events
-Auth -> admin, staff
+Auth -> admin
 {
   "name": String,
   "start": Date,
@@ -56,7 +56,7 @@ HTTP/1.1 200 OK
 #### *Update an event
 ```javascript
 PUT /events/:id
-Auth -> admin, staff
+Auth -> admin
 {
   "name": String,
   "start": Date,
@@ -79,7 +79,7 @@ HTTP/1.1 200 OK
 #### *Partially update an event
 ```javascript
 PATCH /events/:id
-Auth -> admin, staff
+Auth -> admin
 { // all fields optional
   "name": String,
   "start": Date,
@@ -102,7 +102,7 @@ HTTP/1.1 200 OK
 #### *Delete an event
 ```javascript
 DELETE /events/:id
-Auth -> admin, staff
+Auth -> admin
 
 HTTP/1.1 200 OK
 {
