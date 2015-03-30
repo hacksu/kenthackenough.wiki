@@ -19,7 +19,7 @@ We definitely appreciate any help with code that you can provide. Before making 
 6. Come back to this repository and [make a pull request](https://help.github.com/articles/creating-a-pull-request/).
 
 ## Contributing ideas
-We are willing to take constructive criticism. If you have new ideas, or things you think we could do better, don't hesitate to let us know. Again, please keep in mind that a very small team is working on this project, and it's already a full time job as it is. Don't feel bad if your idea isn't used; it probably isn't a bad idea, it's just that there are only 24 hours in a day :)
+We are willing to take constructive criticism. If you have new ideas, or things you think we could do better, don't hesitate to let us know. Again, please keep in mind that a very small team is working on this project, and it's already a full time job as it is. Don't feel bad if your idea isn't used; it doesn't mean it was necessarily a bad idea, it's just that there are only 24 hours in a day :) Also, and this is important, please do not be condescending when giving your opinions. Nobody likes *that* guy.
 
 ## Discussing
 Don't be afraid to discuss anything that's on your mind. The [KHE Slack channel](http://khe.slack.com) is probably the best way to talk about things regarding the codebase, the repository, or the project in general. Just highlight @paul or @robin to get our attention.
