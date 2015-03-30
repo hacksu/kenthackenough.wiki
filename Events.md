@@ -53,29 +53,6 @@ HTTP/1.1 200 OK
 }
 ```
 
-#### *Update an event
-```javascript
-PUT /events/:id
-Auth -> admin
-{
-  "name": String,
-  "start": Date,
-  "end": Date,
-  "group": String,
-  "notify": Boolean
-}
-
-HTTP/1.1 200 OK
-{
-    "_id": String,
-    "name": String,
-    "start": Date,
-    "end": Date,
-    "group": String,
-    "notify": Boolean
-}
-```
-
 #### *Partially update an event
 ```javascript
 PATCH /events/:id
