@@ -11,16 +11,6 @@ HTTP 500 Internal Server Error
 }
 ```
 
-### Authentication
-Many endpoints require user authentication. This API uses HTTP Basic Authentication headers to verify users. It uses two parts, a key and a token:
-```
-<encoded> = base64Encode(<key>:<token>)
-Authorization: Basic <coded>
-```
-Just send that header with each request that needs authorized, the rest is done for you.
-
-To obtain a key and token, please see `POST /users/token`.
-
 ### Live Updates
 We are using Socket.IO to get live updates to/from the server. To connect from a client, use the same base64 encoded string from above:
 ```javascript
