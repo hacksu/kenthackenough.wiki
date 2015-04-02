@@ -1,5 +1,7 @@
 - [Home](Home)
 - [Setup](Setup)
+- [Overview](API)
+    + [Authentication]
 - [API](API)
     + [Users](Users)
     + [Application](Application)
