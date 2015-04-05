@@ -53,6 +53,7 @@ Every so often (e.g. a couple of days), access tokens will expire. This is a sec
 POST /users/token/refresh HTTP/1.1
 {
   client: String,   // your client ID
+  key: String,      // the user's key
   refresh: String   // the refresh token
 }
 
