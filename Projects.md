@@ -65,3 +65,49 @@ HTTP/1.1 200 OK
   "_id": String
 }
 ```
+
+#### Get a pair of projects to vote on
+```javascript
+GET /projects/pair
+
+HTTP/1.1 200 OK
+{
+  "projects": [
+    {
+      "_id": String,
+      "name": String,
+      "rating": Number
+    },
+    {
+      "_id": String,
+      "name": String,
+      "rating": Number
+    }
+  ]
+}
+```
+
+#### Choose a winner from a pair
+```javascript
+PUT /projects/vote
+{
+  "winner": String,  // the ID of the winner
+  "loser": String    // the ID of the loser
+}
+
+HTTP/1.1 200 OK
+{
+  "projects": [
+    {
+      "_id": String,
+      "name": String,
+      "rating": Number
+    },
+    {
+      "_id": String,
+      "name": String,
+      "rating": Number
+    }
+  ]
+}
+```
