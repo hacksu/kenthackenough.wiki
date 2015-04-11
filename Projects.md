@@ -89,7 +89,7 @@ HTTP/1.1 200 OK
 
 #### Choose a winner from a pair
 ```javascript
-PUT /projects/vote
+PUT /projects/pair
 {
   "winner": String,  // the ID of the winner
   "loser": String    // the ID of the loser
