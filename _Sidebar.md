@@ -11,4 +11,5 @@
     + [Tickets](Tickets)
     + [News List](News-List)
     + [Events](Events)
+    + [Projects](Projects)
 - [Contributing](Contributing)
