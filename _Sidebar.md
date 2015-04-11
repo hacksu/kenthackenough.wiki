@@ -12,4 +12,5 @@
     + [News List](News-List)
     + [Events](Events)
     + [Projects](Projects)
+    + [Stats](Stats)
 - [Contributing](Contributing)
