@@ -1,5 +1,3 @@
-**NOT YET IMPLEMENTED**
-
 #### *Add a new project
 ```javascript
 POST /projects
