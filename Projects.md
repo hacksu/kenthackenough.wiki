@@ -42,7 +42,7 @@ HTTP/1.1 200 OK
 ```
 
 #### *Update a project by ID
-```
+```javascript
 PATCH /projects/:id
 {
   "name": String
