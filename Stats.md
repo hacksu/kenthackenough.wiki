@@ -1,5 +1,10 @@
 **NOT YET IMPLEMENTED**
 
+#### Number of people registered each month
+```javascript
+
+```
+
 #### Get the t-shirt size distribution
 ```javascript
 GET /stats/shirts
