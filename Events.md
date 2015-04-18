@@ -3,9 +3,13 @@
 POST /events
 Auth -> admin
 {
-  "name": String,
-  "start": Date,
-  "end": Date,
+  "title": String,       // required
+  "description": String,
+  "start": Date,         // required
+  "end": Date,           // required
+  "type": String,
+  "icon": String,
+  "location": String,
   "group": String,
   "notify": Boolean
 }
@@ -13,9 +17,13 @@ Auth -> admin
 HTTP/1.1 200 OK
 {
   "_id": String,
-  "name": String,
+  "title": String,
+  "description": String,
   "start": Date,
   "end": Date,
+  "type": String,
+  "icon": String,
+  "location": String,
   "group": String,
   "notify": Boolean
 }
@@ -28,9 +36,13 @@ GET /events/:id
 HTTP/1.1 200 OK
 {
   "_id": String,
-  "name": String,
+  "title": String,
+  "description": String,
   "start": Date,
   "end": Date,
+  "type": String,
+  "icon": String,
+  "location": String,
   "group": String,
   "notify": Boolean
 }
@@ -44,9 +56,13 @@ HTTP/1.1 200 OK
 {
   "events": [{
     "_id": String,
-    "name": String,
+    "title": String,
+    "description": String,
     "start": Date,
     "end": Date,
+    "type": String,
+    "icon": String,
+    "location": String,
     "group": String,
     "notify": Boolean
   }]
@@ -58,9 +74,13 @@ HTTP/1.1 200 OK
 PATCH /events/:id
 Auth -> admin
 { // all fields optional
-  "name": String,
+  "title": String,
+  "description": String,
   "start": Date,
   "end": Date,
+  "type": String,
+  "icon": String,
+  "location": String,
   "group": String,
   "notify": Boolean
 }
@@ -68,9 +88,13 @@ Auth -> admin
 HTTP/1.1 200 OK
 {
   "_id": String,
-  "name": String,
+  "title": String,
+  "description": String,
   "start": Date,
   "end": Date,
+  "type": String,
+  "icon": String,
+  "location": String,
   "group": String,
   "notify": Boolean
 }
