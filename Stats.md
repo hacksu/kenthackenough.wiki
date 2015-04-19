@@ -3,6 +3,7 @@
 #### Number of people registered each month
 ```javascript
 GET /stats/registrations
+Auth -> admin, staff
 
 HTTP/1.1 200 OK
 {
@@ -18,6 +19,7 @@ HTTP/1.1 200 OK
 #### Get the t-shirt size distribution
 ```javascript
 GET /stats/shirts
+Auth -> admin, staff
 
 HTTP/1.1 200 OK
 {
