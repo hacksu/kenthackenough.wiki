@@ -41,3 +41,16 @@ HTTP/1.1 200 OK
   }]
 }
 ```
+
+#### Get a gender comparison
+```javascript
+GET /stats/gender
+Auth -> admin, staff
+
+HTTP/1.1 200 OK
+{
+  "male": Number,
+  "female": Number,
+  "other": Number
+}
+```
