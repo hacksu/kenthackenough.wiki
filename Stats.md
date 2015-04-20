@@ -54,3 +54,17 @@ HTTP/1.1 200 OK
   "other": Number
 }
 ```
+
+#### Get a distribution of schools
+```javascript
+GET /stats/schools
+Auth -> admin, staff
+
+HTTP/1.1 200 OK
+{
+  "schools": [{
+    "name": String,
+    "count": Number
+  }]
+}
+```
