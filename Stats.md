@@ -7,12 +7,10 @@ Auth -> admin, staff
 
 HTTP/1.1 200 OK
 {
-  "months": [
-    {
-      "name": String,  // the name of the month
-      "count": Number  // the number of registrations in that month
-    }
-  ]
+  "months": [{
+    "name": String,  // the name of the month
+    "count": Number  // the number of registrations in that month
+  }]
 }
 ```
 
