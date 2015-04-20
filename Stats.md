@@ -37,6 +37,9 @@ Auth -> admin, staff
 
 HTTP/1.1 200 OK
 {
-  "Restriction": Number // for example, "Vegetarian": 8
+  "restrictions": [{
+    "name": String,  // the name of a dietary restriction
+    "count": Number  // the number of people with that restriction
+  }]
 }
 ```
