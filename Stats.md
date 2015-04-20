@@ -29,3 +29,14 @@ HTTP/1.1 200 OK
   "xlarge": Number 
 }
 ```
+
+#### Get the distribution of dietary restrictions
+```javascript
+GET /stats/dietary
+Auth -> admin, staff
+
+HTTP/1.1 200 OK
+{
+  "Restriction": Number // for example, "Vegetarian": 8
+}
+```
