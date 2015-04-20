@@ -1,5 +1,3 @@
-**NOT YET IMPLEMENTED**
-
 #### Number of people registered each month
 ```javascript
 GET /stats/registrations
