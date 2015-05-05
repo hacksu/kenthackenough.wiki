@@ -4,7 +4,8 @@ POST /tickets
 {
   "subject": String,
   "body": String,
-  "replyTo": String
+  "replyTo": String,
+  "name": String
 }
 
 HTTP/1.1 200 OK
@@ -13,6 +14,7 @@ HTTP/1.1 200 OK
   "subject": String,
   "body": String,
   "replyTo": String,
+  "name": String,
   "worker": String,
   "open": Boolean,
   "inProgress": Boolean,
@@ -32,6 +34,7 @@ HTTP/1.1 200 OK
     "subject": String,
     "body": String,
     "replyTo": String,
+    "name": String,
     "worker": String,
     "open": Boolean,
     "inProgress": Boolean,
@@ -51,6 +54,7 @@ HTTP/1.1 200 OK
   "subject": String,
   "body": String,
   "replyTo": String,
+  "name": String,
   "worker": String,
   "open": Boolean,
   "inProgress": Boolean,
@@ -72,6 +76,7 @@ HTTP/1.1 200 OK
   "subject": String,
   "body": String,
   "replyTo": String,
+  "name": String,
   "worker": String,
   "open": Boolean,
   "inProgress": Boolean,
