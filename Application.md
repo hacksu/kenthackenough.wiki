@@ -311,3 +311,11 @@ HTTP/1.1 200 OK
   "filename": String   // use this to update the user's application object
 }
 ```
+
+#### Download a resume
+```javascript
+GET /users/application/resume/:filename
+
+HTTP/1.1 200 OK
+// Response will be the file download
+```
