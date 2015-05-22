@@ -16,7 +16,9 @@ Auth
   "major": String,          // degree
   "conduct": Boolean,       // agree to MLH code of conduct?
   "travel": Boolean,        // need travel reimbursement?
-  "waiver": Boolean         // agreed to waiver?
+  "waiver": Boolean,        // agreed to waiver?
+  "resume": String,         // the filename of their resume
+  "link": String            // a github/linkedin link
 }
 
 HTTP/1.1 200 OK
@@ -44,7 +46,9 @@ HTTP/1.1 200 OK
     "going": Boolean,
     "checked": Boolean,
     "created": Date,
-    "door": Boolean
+    "door": Boolean,
+    "resume": String,
+    "link": String
   }
 }
 ```
@@ -79,7 +83,9 @@ HTTP/1.1 200 OK
     "going": Boolean,
     "checked": Boolean,
     "created": Date,
-    "door": Boolean
+    "door": Boolean,
+    "resume": String,
+    "link": String
   }
 }
 ```
@@ -114,7 +120,9 @@ HTTP/1.1 200 OK
     "going": Boolean,
     "checked": Boolean,
     "created": Date,
-    "door": Boolean
+    "door": Boolean,
+    "resume": String,
+    "link": String
   }
 }
 ```
@@ -150,7 +158,9 @@ HTTP/1.1 200 OK
       "going": Boolean,
       "checked": Boolean,
       "created": Date,
-      "door": Boolean
+      "door": Boolean,
+      "resume": String,
+      "link": String
     }
   }]
 }
@@ -174,7 +184,9 @@ Auth
   "major": String,
   "conduct": Boolean,
   "travel": Boolean,
-  "waiver": Boolean
+  "waiver": Boolean,
+  "resume": String,
+  "link": String
 }
 
 HTTP/1.1 200 OK
@@ -202,7 +214,9 @@ HTTP/1.1 200 OK
     "going": Boolean,
     "checked": Boolean,
     "created": Date,
-    "door": Boolean
+    "door": Boolean,
+    "resume": String,
+    "link": String
   }
 }
 ```
@@ -226,7 +240,9 @@ Auth -> admin, staff
   "major": String,
   "conduct": Boolean,
   "travel": Boolean,
-  "waiver": Boolean
+  "waiver": Boolean,
+  "resume": String,
+  "link": String
 }
 
 HTTP/1.1 200 OK
@@ -254,7 +270,9 @@ HTTP/1.1 200 OK
     "going": Boolean,
     "checked": Boolean,
     "created": Date,
-    "door": Boolean
+    "door": Boolean,
+    "resume": String,
+    "link": String
   }
 }
 ```
@@ -278,5 +296,18 @@ Auth -> admin, staff
 HTTP/1.1 200 OK
 {
   "_id": String
+}
+```
+
+#### Upload a resume
+```javascript
+POST /users/application/resume
+{
+  "resume": File   // A PDF or .docx
+}
+
+HTTP/1.1 200 OK
+{
+  "filename": String   // use this to update the user's application object
 }
 ```
