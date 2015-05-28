@@ -151,3 +151,15 @@ HTTP/1.1 200 OK
   "_id": String
 }
 ```
+
+#### Reset a password
+This will send an email with a randomly generated new password to the user
+```javascript
+POST /users/reset
+{
+  "email": String
+}
+
+HTTP/1.1 200 OK
+{}
+```
