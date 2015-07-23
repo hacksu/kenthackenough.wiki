@@ -46,7 +46,7 @@ Authorization: Basic YWdpZXJnaWVyb2dpMjM0MjQ=
 On the backend, that header will be parsed and used to ensure that the user is authorizing each request.
 
 ## Step 3: Refreshing a token
-Every so often (e.g. a couple of days), access tokens will expire. This is a security measure to ensure that stolen tokens don't last too long. On the client side, you will have to take measures to refresh tokens before they expire. In Step 1, we received a token expiration date. All you have to do is make sure you make the following request before that date passes.
+Every so often (e.g. a couple weeks), access tokens will expire. This is a security measure to ensure that stolen tokens don't last too long. On the client side, you will have to take measures to refresh tokens before they expire. In Step 1, we received a token expiration date. All you have to do is make sure you make the following request before that date passes.
 
 ```javascript
 // Request:
