@@ -66,3 +66,9 @@ HTTP/1.1 200 OK
   }]
 }
 ```
+
+You can also query all of the `/stats` routes by adding your query to the request URI, like this:
+```
+GET /stats/gender?checked=true
+```
+The above will return the gender distribution of attendees who are checked in. You can run queries against any property in the Application model.
