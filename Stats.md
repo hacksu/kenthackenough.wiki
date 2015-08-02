@@ -67,6 +67,7 @@ HTTP/1.1 200 OK
 }
 ```
 
+#### Queries
 You can also query all of the `/stats` routes by adding your query to the request URI, like this:
 ```
 GET /stats/gender?checked=true
