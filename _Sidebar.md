@@ -13,5 +13,5 @@
     + [Events](Events)
     + [Projects](Projects)
     + [Stats](Stats)
-    + [Events](Events)
+    + [Exports](Exports)
 - [Contributing](Contributing)
