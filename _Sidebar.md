@@ -14,4 +14,5 @@
     + [Projects](Projects)
     + [Stats](Stats)
     + [Exports](Exports)
+    + [About](About)
 - [Contributing](Contributing)
