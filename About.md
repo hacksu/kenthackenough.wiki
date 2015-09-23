@@ -1,6 +1,6 @@
 #### *Create/update the about page
 ```javascript
-POST /about
+PUT /about
 Auth -> admin, staff
 {
   "text": String    // markdown
