@@ -15,4 +15,5 @@
     + [Stats](Stats)
     + [Exports](Exports)
     + [About](About)
+    + [Devices](Devices)
 - [Contributing](Contributing)
