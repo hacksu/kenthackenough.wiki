@@ -15,5 +15,6 @@
     + [Stats](Stats)
     + [Exports](Exports)
     + [About](About)
-    + [Devices](Devices)
+- [Push Notifications](Push-Notifications)
+- [Web Sockets](Web-Sockets)
 - [Contributing](Contributing)
