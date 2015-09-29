@@ -10,20 +10,21 @@
 ##### Run tests:
 Simply run: `npm test`
 
-This is an alias for: `vagrant ssh -c 'cd /vagrant && mocha'`
+This will SSH into the VM and run the mocha tests.
 
 ##### Start the server:
 
-To actually start/restart the dev server, just run `npm start`.
+To run the server on your VM, you have to options. To run it and see all the logging statements on your screen, just type `npm run server`.
 
-This is an alias for: `vagrant ssh -c 'cd /vagrant && pm2 startOrRestart processes.json'`
+To start the server in the "background" with [PM2](https://github.com/Unitech/pm2), just type: `npm start`.
 
 ## Production
 We're running Ubuntu 14.04LTS in production. The `provision.sh` script should install and setup everything you need to run the app, as long as you put the repository in `/var/www/kenthackenough`.
 
 1. Clone this repository
-2. `cp config/config_example.js config/config.js`
-3. Open `config/config.js` and enter desired values
-4. `npm install`
-5. `npm rebuild`
-6. `./provision.sh`
+1. `cp config/config_example.js config/config.js`
+1. Open `config/config.js` and enter desired values
+1. `./provision.sh`
+1. `npm install`
+1. `npm rebuild`
+1. `pm2 start processes.json`
