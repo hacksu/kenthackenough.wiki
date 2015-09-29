@@ -11,7 +11,6 @@
     + [Tickets](Tickets)
     + [News List](News-List)
     + [Events](Events)
-    + [Projects](Projects)
     + [Stats](Stats)
     + [Exports](Exports)
     + [About](About)
