@@ -3,6 +3,7 @@
 - [Overview](API)
 - [Contributing](Contributing)
 - [API Docs](API)
+  - Modules
     + [Users](Users)
     + [Application](Application)
     + [URL Shortener](URL-Shortener)
