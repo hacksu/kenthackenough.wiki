@@ -1,6 +1,5 @@
 - [Home](Home)
 - [Setup](Setup)
-- [Overview](API)
 - [Contributing](Contributing)
 - [API Docs](API)
   - [Resources](API)
