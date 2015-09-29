@@ -5,7 +5,7 @@ POST /projects
   "name": String
 }
 
-HTTP/1.1 200 OK
+HTTP/1.1 201 Created
 {
   "_id": String,
   "name": String,
