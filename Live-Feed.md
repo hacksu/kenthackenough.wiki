@@ -6,7 +6,7 @@ Auth -> admin, staff
   "text": String    // markdown
 }
 
-HTTP/1.1 200 OK
+HTTP/1.1 201 Created
 {
   "_id": String,
   "created": Date,
