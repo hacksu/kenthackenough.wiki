@@ -3,7 +3,6 @@
 - [Overview](API)
 - [Contributing](Contributing)
 - [API Docs](API)
-  - Resources
     + [Users](Users)
     + [Application](Application)
     + [URL Shortener](URL-Shortener)
@@ -15,7 +14,7 @@
     + [Stats](Stats)
     + [Exports](Exports)
     + [About](About)
-  - Miscellaneous
+- Miscellaneous
     + [Authentication](Authentication)
     + [Push Notifications](Push-Notifications)
     + [Web Sockets](Web-Sockets)
