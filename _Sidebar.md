@@ -15,7 +15,7 @@
     + [Stats](Stats)
     + [Exports](Exports)
     + [About](About)
-  - Miscellaneous
+  - [Miscellaneous]()
     + [Authentication](Authentication)
     + [Push Notifications](Push-Notifications)
     + [Web Sockets](Web-Sockets)
