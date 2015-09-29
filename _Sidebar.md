@@ -1,7 +1,6 @@
 - [Home](Home)
 - [Setup](Setup)
 - [Overview](API)
-    + [Authentication](Authentication)
 - [API](API)
     + [Users](Users)
     + [Application](Application)
@@ -14,6 +13,8 @@
     + [Stats](Stats)
     + [Exports](Exports)
     + [About](About)
-- [Push Notifications](Push-Notifications)
-- [Web Sockets](Web-Sockets)
+- Miscellaneous
+    + [Authentication](Authentication)
+    + [Push Notifications](Push-Notifications)
+    + [Web Sockets](Web-Sockets)
 - [Contributing](Contributing)
