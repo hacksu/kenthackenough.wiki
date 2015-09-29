@@ -6,7 +6,7 @@ POST /users
   "password": String
 }
 
-HTTP/1.1 201 OK
+HTTP/1.1 201 Created
 {
   "key": String,
   "token": String,
@@ -24,7 +24,7 @@ Auth -> admin, staff
   "phone": String   // phone number
 }
 
-HTTP/1.1 200 OK
+HTTP/1.1 201 Created
 {
   "_id": String,
   "email": String,
@@ -62,7 +62,7 @@ POST /users/token
   "password": String
 }
 
-HTTP/1.1 201 OK
+HTTP/1.1 201 Created
 {
   "key": String,
   "token": String,
