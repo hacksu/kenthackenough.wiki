@@ -6,7 +6,7 @@ POST /users
   "password": String
 }
 
-HTTP/1.1 200 OK
+HTTP/1.1 201 OK
 {
   "key": String,
   "token": String,
