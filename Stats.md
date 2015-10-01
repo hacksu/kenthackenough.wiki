@@ -67,6 +67,17 @@ HTTP/1.1 200 OK
 }
 ```
 
+#### Get the number of applied attendees
+```javascript
+GET /stats/count
+Auth -> admin, staff
+
+HTTP/1.1 200 OK
+{
+  "count": Number
+}
+```
+
 #### Queries
 You can also query all of the `/stats` routes by adding your query to the request URI, like this:
 ```
