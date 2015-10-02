@@ -49,6 +49,7 @@ HTTP/1.1 200 OK
 ```
 
 #### Get a list of events
+Add the query string `?icons=true` at the end to fetch a list of pre-built icon URLs.
 ```javascript
 GET /events
 
