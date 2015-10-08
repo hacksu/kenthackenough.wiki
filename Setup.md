@@ -15,7 +15,7 @@ This will SSH into the VM and run the mocha tests.
 
 To run the server on your VM, you have to options. To run it and see all the logging statements on your screen, just type `make vagrant-server`.
 
-To start the server in the "background" with [PM2](https://github.com/Unitech/pm2), just type: `npm start`.
+To start the server in the "background" with [PM2](https://github.com/Unitech/pm2), just type: `make start`.
 
 ## Production
 We're running Ubuntu 14.04LTS in production. The `provision.sh` script should install and setup everything you need to run the app, as long as you put the repository in `/var/www/kenthackenough`.
