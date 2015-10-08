@@ -5,16 +5,15 @@
 4. `cp config/config_example.js config/config.js`
 5. Open `config/config.js` and enter desired values
 6. `vagrant up`
-7. `npm run build`
 
 ##### Run tests:
-Simply run: `npm test`
+Simply run: `make vagrant-test`
 
 This will SSH into the VM and run the mocha tests.
 
 ##### Start the server:
 
-To run the server on your VM, you have to options. To run it and see all the logging statements on your screen, just type `npm run server`.
+To run the server on your VM, you have to options. To run it and see all the logging statements on your screen, just type `make vagrant-server`.
 
 To start the server in the "background" with [PM2](https://github.com/Unitech/pm2), just type: `npm start`.
 
@@ -27,4 +26,19 @@ We're running Ubuntu 14.04LTS in production. The `provision.sh` script should in
 1. `./provision.sh`
 1. `npm install`
 1. `npm rebuild`
-1. `pm2 start processes.json`
+1. `make start`
+
+## Make commands
+There are several `make` commands available to make your life easier. Here they are:
+```
+make test    # Runs tests
+make server  # Runs a debugging server
+make start   # Starts the pm2 process
+make stop    # Stops the pm2 process
+```
+These tests all act on your local machine. If you would like to run the same commands on the Vagrant VM without SSHing, just prepend `vagrant-` to the command, like this:
+```
+make vagrant-test   # SSHs into the VM, runs all the tests, and then closes the connection
+make vagrant-start  # Starts the pm2 process on the VM
+...
+```
