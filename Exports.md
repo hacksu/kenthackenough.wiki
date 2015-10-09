@@ -1,6 +1,7 @@
 #### Download a CSV of all applied attendees
+You can also add a query string to the URL that matches against the application model.
 ```javascript
-GET /exports/attendees
+GET /exports/attendees?checked=true
 
 HTTP/1.1 200 OK
 // CSV
