@@ -7,13 +7,13 @@
 6. `vagrant up`
 
 ##### Run tests:
-Simply run: `make vagrant-test`
+Simply run: `make vm:test`
 
 This will SSH into the VM and run the mocha tests.
 
 ##### Start the server:
 
-To run the server on your VM, you have to options. To run it and see all the logging statements on your screen, just type `make vagrant-server`.
+To run the server on your VM, you have to options. To run it and see all the logging statements on your screen, just type `make vm:server`.
 
 To start the server in the "background" with [PM2](https://github.com/Unitech/pm2), just type: `make start`.
 
@@ -36,9 +36,9 @@ make server  # Runs a debugging server
 make start   # Starts the pm2 process
 make stop    # Stops the pm2 process
 ```
-These tests all act on your local machine. If you would like to run the same commands on the Vagrant VM without SSHing, just prepend `vagrant-` to the command, like this:
+These tests all act on your local machine. If you would like to run the same commands on the Vagrant VM without SSHing, just prepend `vm:` to the command, like this:
 ```
-make vagrant-test   # SSHs into the VM, runs all the tests, and then closes the connection
-make vagrant-start  # Starts the pm2 process on the VM
+make vm:test   # SSHs into the VM, runs all the tests, and then closes the connection
+make vm:start  # Starts the pm2 process on the VM
 ...
 ```
