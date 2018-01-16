@@ -11,7 +11,9 @@ HTTP/1.1 201 Created
 {
   "key": String,
   "token": String,
-  "role": String
+  "role": String,
+  "refresh": String,
+  "expires": String
 }
 ```
 
