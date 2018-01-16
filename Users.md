@@ -3,7 +3,8 @@
 POST /users
 {
   "email": String,
-  "password": String
+  "password": String,
+  "client": String
 }
 
 HTTP/1.1 201 Created
